@@ -4,4 +4,4 @@ Welcome to the FVS_Bafna-Berman-Fujito wiki! This page provides information abou
 * You can download the source files and add them to your favorite Java IDE project OR
 * use directly the `FVS.zip` archive file provided
 
-The project need to be run as an `Ant Build` (Don't forget to check `_Run_` in targets while executing).
+The project need to be run as an `Ant Build` (Don't forget to check _Run_ in targets while executing).
