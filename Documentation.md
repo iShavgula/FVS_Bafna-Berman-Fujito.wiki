@@ -1,6 +1,6 @@
 # Classes
-* [FVSPoint](#FVSPoint)
-* [DefaultTeam](DefaultTeam)
+* <a class=scroll href=#intro>FVSPoint</a>
+* <a class=scroll href=#about>DefaultTeam</a>
 
 
 ## [](#FVSPoint)FVSPoint
@@ -117,7 +117,11 @@ This class contains all the methods used for implementation of the algorithm. Th
         * _val_ : the new value
       * Setter for the attribute _isUsed_
 
+<section id=intro> … </section>
+<section id=about> … </section>
 
+
+<script type="text/javascript">https://github.com/bendc/anchor-scroll/blob/master/scroll.min.js</script>
 <script type="text/javascript">
 $(document).on("click", "a[href^=#DefaultTeam]", function(e) {
   var id = $(this).attr("href"); // grab the href attribute value
