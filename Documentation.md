@@ -68,38 +68,27 @@ This class contains all the methods used for implementation of the algorithm. Th
     * _originalPoints_
       * Access Modifier: _`private`_
       * Type : _[ArrayList](http://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html)<[Point](http://docs.oracle.com/javase/7/docs/api/java/awt/Point.html)>_
-      * Represents the point of the FVS
+      * Represents the list of the original points of the FVS
     * _G_
       * Access Modifier: _`private`_
-      * Type: _[ArrayList](http://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html)<[FVSPoint](https://github.com/iShavgula/FVS_Bafna-Berman-Fujito/wiki/Documentation/_edit#fvspoint)>_
-      * The weight of the point 
+      * Type: _[ArrayList](http://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html)\<[[FVSPoint|Documentation#fvspoint]]\>_
+      * Stores a part of the original points which represent a valid FVS
     * _F_
       * Access Modifier: _`private`_
-      * Type: _[ArrayList](http://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html)<[[FVSPoint|Documentation#fvspoint]]>_
-      * Flag to distinguish already visited points from the rest
+      * Type: _[ArrayList](http://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html)\<[[FVSPoint|Documentation#fvspoint]]\>_
+      * Stores a part of the original points which should be removed from the set to get a valid FVS
     * _STACK_
       * Access Modifier: _`private`_
-      * Type: _[ArrayList](http://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html)<<[[FVSPoint|Documentation#fvspoint]]>>_
-      * Flag to distinguish already visited points from the rest
-  * Constructors
-    * #1
-      * Parameters
-        * _root_
-          * Type : _`Point`
-          * Represents the point of the FVS
-    * #2
-      * Parameters
-        * _root_
-          * Type : _`Point`
-          * Represents the point of the FVS
-        * _w_
-          * Type : _[double](https://docs.oracle.com/javase/tutorial/java/nutsandbolts/datatypes.html)_
-          * Custom weight value
+      * Type: _[ArrayList](http://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html)\<[[FVSPoint|Documentation#fvspoint]]\>_
+      * FILO used to put back a part of points into `G` so that it stays a valid FVS
+  
   * Methods
-    * _getRoot()_
+    * _calculFVS([ArrayList](http://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html)<[Point](http://docs.oracle.com/javase/7/docs/api/java/awt/Point.html)> points)_
       * Access Modifier: `public`
-      * Return type: `Point`
-      * Getter for the attribute _root_
+      * Return type: _[ArrayList](http://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html)<[Point](http://docs.oracle.com/javase/7/docs/api/java/awt/Point.html)>_
+      * Parameters:
+        * _w_: a set of original points in initial graph
+      * Returns a set of points which should be removed from initial graph
     * _w()_
       * Access Modifier: `public`
       * Return type: _[double](https://docs.oracle.com/javase/tutorial/java/nutsandbolts/datatypes.html)_
