@@ -116,3 +116,16 @@ This class contains all the methods used for implementation of the algorithm. Th
       * Parameters
         * _val_ : the new value
       * Setter for the attribute _isUsed_
+
+
+$(document).on("click", "a[href^=#]", function(e) {
+  var id = $(this).attr("href"); // grab the href attribute value
+
+  if($(id).length > 0) {
+    // prevents default behavior of links.
+    e.preventDefault();
+
+    // trigger scroll
+    controller.scrollTo(id);
+  }
+});
