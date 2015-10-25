@@ -1,6 +1,6 @@
 # Classes
 * [FVSPoint](#FVSPoint)
-* [DefaultTeam](#DefaultTeam)
+* [DefaultTeam](#DefaultTeam-ref)
 
 
 ## [](#FVSPoint)FVSPoint
@@ -119,7 +119,7 @@ This class contains all the methods used for implementation of the algorithm. Th
 
 
 <script type="text/javascript">
-$(document).on("click", "a[href^=#]", function(e) {
+$(document).on("click", "a[href^=#DefaultTeam]", function(e) {
   var id = $(this).attr("href"); // grab the href attribute value
 
   if($(id).length > 0) {
