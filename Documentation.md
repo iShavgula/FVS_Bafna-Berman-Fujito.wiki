@@ -1,6 +1,6 @@
 # Classes
-* [FVSPoint](#FVSPoint)
-* [DefaultTeam](#DefaultTeam)
+* [FVSPoint](Documentation#FVSPoint)
+* [DefaultTeam](Documentation#DefaultTeam)
 
 
 ## FVSPoint
