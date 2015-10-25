@@ -1,3 +1,4 @@
+<script type="text/javascript">https://github.com/bendc/anchor-scroll/blob/master/scroll.min.js</script>
 # Classes
 * <a class=scroll href=#intro>FVSPoint</a>
 * <a class=scroll href=#about>DefaultTeam</a>
@@ -120,8 +121,6 @@ This class contains all the methods used for implementation of the algorithm. Th
 <section id=intro> … </section>
 <section id=about> … </section>
 
-
-<script type="text/javascript">https://github.com/bendc/anchor-scroll/blob/master/scroll.min.js</script>
 <script type="text/javascript">
 $(document).on("click", "a[href^=#DefaultTeam]", function(e) {
   var id = $(this).attr("href"); // grab the href attribute value
