@@ -5,3 +5,9 @@ Welcome to the FVS_Bafna-Berman-Fujito wiki! This page provides information abou
 * use directly the `FVS.zip` archive file provided
 
 The project need to be run as an `Ant Build` (Don't forget to check _Run_ in targets while executing).
+
+# Running custom tests
+By default the test data will be ridden from file called **input.points** which should be placed in the root directory of the project. You can replace the data inside by your custom test data.
+
+### Input test structure
+Input test structure couldn't be simpler than it is. **i**-th line should contain coordinates in _integer_ for **i**-th point.
