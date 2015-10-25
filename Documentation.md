@@ -118,6 +118,7 @@ This class contains all the methods used for implementation of the algorithm. Th
       * Setter for the attribute _isUsed_
 
 
+<script type="text/javascript">
 $(document).on("click", "a[href^=#]", function(e) {
   var id = $(this).attr("href"); // grab the href attribute value
 
@@ -129,3 +130,4 @@ $(document).on("click", "a[href^=#]", function(e) {
     controller.scrollTo(id);
   }
 });
+</script>
