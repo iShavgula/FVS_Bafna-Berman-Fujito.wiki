@@ -9,39 +9,39 @@ This class is used to regroup all the data concerned to each point in one corres
 
   * Properties
     * _root_
-      * Access Modifier: `private`
-      * Type : `Point`
+      * Access Modifier: _`private`_
+      * Type : _[Point](http://docs.oracle.com/javase/7/docs/api/java/awt/Point.html)_
       * Represents the point of the FVS
     * _w_
-      * Access Modifier: `private`
-      * Type: `double`
+      * Access Modifier: _`private`_
+      * Type: _[double](https://docs.oracle.com/javase/tutorial/java/nutsandbolts/datatypes.html)_
       * The weight of the point 
     * _isUsed_
-      * Access Modifier: `private`
-      * Type: `boolean`
+      * Access Modifier: _`private`_
+      * Type: _[boolean](https://docs.oracle.com/javase/tutorial/java/nutsandbolts/datatypes.html)_
       * Flag to distinguish already visited points from the rest
   * Constructors
     * #1
       * Parameters
         * _root_
-          * Type : `Point`
+          * Type : _[Point](http://docs.oracle.com/javase/7/docs/api/java/awt/Point.html)_
           * Represents the point of the FVS
     * #2
       * Parameters
         * _root_
-          * Type : `Point`
+          * Type : _[Point](http://docs.oracle.com/javase/7/docs/api/java/awt/Point.html)_
           * Represents the point of the FVS
         * _w_
-          * Type : `double`
+          * Type : _[double](https://docs.oracle.com/javase/tutorial/java/nutsandbolts/datatypes.html)_
           * Custom weight value
   * Methods
     * _getRoot()_
       * Access Modifier: `public`
-      * Return type: `Point`
+      * Return type: _[Point](http://docs.oracle.com/javase/7/docs/api/java/awt/Point.html)_
       * Getter for the attribute _root_
     * _w()_
       * Access Modifier: `public`
-      * Return type: `double`
+      * Return type: _[double](https://docs.oracle.com/javase/tutorial/java/nutsandbolts/datatypes.html)_
       * Getter for the attribute _w_
     * _setW(double w)_
       * Access Modifier: `public`
@@ -51,7 +51,7 @@ This class is used to regroup all the data concerned to each point in one corres
       * Setter for the attribute _w_
     * _getIsUsed()_
       * Access Modifier: `public`
-      * Return type: `boolean`
+      * Return type: _[boolean](https://docs.oracle.com/javase/tutorial/java/nutsandbolts/datatypes.html)_
       * Getter for the attribute _isUsed_
     * _setIsUsed(boolean val)_
       * Access Modifier: `public`
@@ -66,34 +66,34 @@ This class contains all the methods used for implementation of the algorithm. Th
 
 * Properties
     * _originalPoints_
-      * Access Modifier: `private`
-      * Type : `<[ArrayList](http://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html)>`
+      * Access Modifier: _`private`_
+      * Type : _[ArrayList](http://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html)<[Point](http://docs.oracle.com/javase/7/docs/api/java/awt/Point.html)>_
       * Represents the point of the FVS
     * _G_
-      * Access Modifier: `private`
-      * Type: `double`
+      * Access Modifier: _`private`_
+      * Type: _[ArrayList](http://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html)<[Point](http://docs.oracle.com/javase/7/docs/api/java/awt/Point.html)>_
       * The weight of the point 
     * _F_
-      * Access Modifier: `private`
+      * Access Modifier: _`private`_
       * Type: `boolean`
       * Flag to distinguish already visited points from the rest
     * _STACK_
-      * Access Modifier: `private`
+      * Access Modifier: _`private`_
       * Type: `boolean`
       * Flag to distinguish already visited points from the rest
   * Constructors
     * #1
       * Parameters
         * _root_
-          * Type : `Point`
+          * Type : _`Point`
           * Represents the point of the FVS
     * #2
       * Parameters
         * _root_
-          * Type : `Point`
+          * Type : _`Point`
           * Represents the point of the FVS
         * _w_
-          * Type : `double`
+          * Type : __[double](https://docs.oracle.com/javase/tutorial/java/nutsandbolts/datatypes.html)_
           * Custom weight value
   * Methods
     * _getRoot()_
@@ -102,7 +102,7 @@ This class contains all the methods used for implementation of the algorithm. Th
       * Getter for the attribute _root_
     * _w()_
       * Access Modifier: `public`
-      * Return type: `double`
+      * Return type: _[double](https://docs.oracle.com/javase/tutorial/java/nutsandbolts/datatypes.html)_
       * Getter for the attribute _w_
     * _setW(double w)_
       * Access Modifier: `public`
