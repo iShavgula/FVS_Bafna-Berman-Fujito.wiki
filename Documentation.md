@@ -60,9 +60,9 @@ This class is used to regroup all the data concerned to each point in one corres
         * _val_ : the new value
       * Setter for the attribute _isUsed_
 
+
 ### DefaultTeam
 This class contains all the methods used for implementation of the algorithm. This is the _engine_ class of the application.
-
 
 * Properties
     * _originalPoints_
@@ -71,15 +71,15 @@ This class contains all the methods used for implementation of the algorithm. Th
       * Represents the point of the FVS
     * _G_
       * Access Modifier: _`private`_
-      * Type: _[ArrayList](http://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html)<[Point](http://docs.oracle.com/javase/7/docs/api/java/awt/Point.html)>_
+      * Type: _[ArrayList](http://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html)<[FVSPoint](https://github.com/iShavgula/FVS_Bafna-Berman-Fujito/wiki/Documentation/_edit#fvspoint)>_
       * The weight of the point 
     * _F_
       * Access Modifier: _`private`_
-      * Type: `boolean`
+      * Type: _[ArrayList](http://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html)<[[FVSPoint|Documentation#fvspoint]]>_
       * Flag to distinguish already visited points from the rest
     * _STACK_
       * Access Modifier: _`private`_
-      * Type: `boolean`
+      * Type: _[ArrayList](http://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html)<<[[FVSPoint|Documentation#fvspoint]]>>_
       * Flag to distinguish already visited points from the rest
   * Constructors
     * #1
@@ -93,7 +93,7 @@ This class contains all the methods used for implementation of the algorithm. Th
           * Type : _`Point`
           * Represents the point of the FVS
         * _w_
-          * Type : __[double](https://docs.oracle.com/javase/tutorial/java/nutsandbolts/datatypes.html)_
+          * Type : _[double](https://docs.oracle.com/javase/tutorial/java/nutsandbolts/datatypes.html)_
           * Custom weight value
   * Methods
     * _getRoot()_
