@@ -65,15 +65,19 @@ This class contains all the methods used for implementation of the algorithm. Th
 
 
 * Properties
-    * _root_
+    * _originalPoints_
       * Access Modifier: `private`
-      * Type : `Point`
+      * Type : `<[ArrayList](http://docs.oracle.com/javase/7/docs/api/java/util/ArrayList.html)>`
       * Represents the point of the FVS
-    * _w_
+    * _G_
       * Access Modifier: `private`
       * Type: `double`
       * The weight of the point 
-    * _isUsed_
+    * _F_
+      * Access Modifier: `private`
+      * Type: `boolean`
+      * Flag to distinguish already visited points from the rest
+    * _STACK_
       * Access Modifier: `private`
       * Type: `boolean`
       * Flag to distinguish already visited points from the rest
@@ -116,18 +120,3 @@ This class contains all the methods used for implementation of the algorithm. Th
       * Parameters
         * _val_ : the new value
       * Setter for the attribute _isUsed_
-
-
-<script type="text/javascript">
-$(document).on("click", "a[href^=#DefaultTeam]", function(e) {
-  var id = $(this).attr("href"); // grab the href attribute value
-
-  if($(id).length > 0) {
-    // prevents default behavior of links.
-    e.preventDefault();
-
-    // trigger scroll
-    controller.scrollTo(id);
-  }
-});
-</script>
