@@ -1,6 +1,6 @@
 # Classes
-* FVSPoint
+* [FVSPoint](FVSPoint)
 * DefaultTeam
 
-> asdasd
-> 6574esf wefsd
+
+### [[FVSPoint|FVSPoint]]
