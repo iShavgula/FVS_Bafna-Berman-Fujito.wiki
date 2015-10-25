@@ -3,7 +3,7 @@
 * [DefaultTeam](#DefaultTeam)
 
 
-## [[FVSPoint|FVSPoint]]
+## FVSPoint
 ##### Description
 This class is used to regroup all the data concerned to each point in one corresponding object of type FVSPoint.
 
@@ -60,7 +60,7 @@ This class is used to regroup all the data concerned to each point in one corres
         * _val_ : the new value
       * Setter for the attribute _isUsed_
 
-### [[DefaultTeam|DefaultTeam]]
+### DefaultTeam
 This class contains all the methods used for implementation of the algorithm. This is the _engine_ class of the application.
 
 
