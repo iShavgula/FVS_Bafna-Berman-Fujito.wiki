@@ -13,4 +13,4 @@ By default the test data will be ridden from file called **input.points** which 
 Input test structure couldn't be simpler than it is. _i_-th line should contain 2D coordinates in _integer_ for _i_-th point.
 
 
-### [Documentation](https://github.com/iShavgula/FVS_Bafna-Berman-Fujito/wiki/Documentation)
+### [Documentation Page](https://github.com/iShavgula/FVS_Bafna-Berman-Fujito/wiki/Documentation)
