@@ -1,11 +1,9 @@
 # Classes
-<a class=scroll href=#intro>Intro</a>
-<a class=scroll href=#about>About</a>
-* [[FVSPoint|FVSPoint]]
-* [[DefaultTeam|DefaultTeam]] <a class=scroll href=#about>DefaultTeam</a>
+* [FVSPoint](#FVSPoint)
+* [DefaultTeam](#DefaultTeam)
 
 
-## [](#FVSPoint)FVSPoint
+## [[FVSPoint|FVSPoint]]
 ##### Description
 This class is used to regroup all the data concerned to each point in one corresponding object of type FVSPoint.
 
@@ -62,7 +60,7 @@ This class is used to regroup all the data concerned to each point in one corres
         * _val_ : the new value
       * Setter for the attribute _isUsed_
 
-### [](#DefaultTeam)DefaultTeam
+### [[DefaultTeam|DefaultTeam]]
 This class contains all the methods used for implementation of the algorithm. This is the _engine_ class of the application.
 
 
@@ -119,13 +117,6 @@ This class contains all the methods used for implementation of the algorithm. Th
         * _val_ : the new value
       * Setter for the attribute _isUsed_
 
-<section id=intro> … </section>
-<section id=about> … </section>
-
-<script type="text/javascript">
-document.addEventListener("DOMContentLoaded",function(){for(var c=document.querySelectorAll("a.scroll"),a=c.length,e=/firefox|trident/i.test(navigator.userAgent)?document.documentElement:document.body;a--;)c.item(a).addEventListener("click",function(c){var f,d=e.scrollTop,a=document.getElementById(/[^#]+$/.exec(this.href)[0]).getBoundingClientRect().top,g=e.scrollHeight-window.innerHeight,h=d+a<g?a:g-d,k=function(a){f=f||a;a-=f;var c;var b=a;c=1>(b/=450)?h/2*b*b*b+d:h/2*((b-=2)*b*b+2)+d;e.scrollTop=
-c;900>a&&requestAnimationFrame(k)};requestAnimationFrame(k);c.preventDefault()})});
-</script>
 
 <script type="text/javascript">
 $(document).on("click", "a[href^=#DefaultTeam]", function(e) {
